@@ -20,7 +20,7 @@ There are two main ways that GitHub allows for collaborating: 1. command line *g
 
         git add filename
 
-### Merging Repositories
+#### Merging Repositories
 * When you're ready to merge from the master repository, follow the instructions on [merging an upstream repository into your fork](https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/)
 * This page from GitHub on [collaborating issues and pull requests](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/) has a lot of information to wade through, but can be very helpful with learning how to merge and such.
 
